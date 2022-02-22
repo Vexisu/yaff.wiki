@@ -7,7 +7,7 @@ Some parts of the framework, like colors, can be customized by changing values o
 
 # Versions
 At this stage of development versions are not present, but in the near future, the following form will be used:\
-_x.y.z_, where
+_x.y.z_, where:
 - _x_ - a number of version, in which certain milestones were achieved,
 - _y_ - a indicator of a release with new features,
 - _z_ - an iteration of introduced bugfixes.
