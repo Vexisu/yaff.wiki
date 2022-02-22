@@ -3,7 +3,7 @@ This framework is the part of Yabi, the blog engine, however it can be used to c
 
 # Short overview
 The main goal of this framework is to be developer-friendly and easy in customization.
-Some parts of the framework, like colors, can be customised by changing values of variables in yaff.css file.
+Some parts of the framework, like colors, can be customized by changing values of variables in yaff.css file.
 
 # Versions
 At this stage of development versions are not present, but in the near future, the following form will be used:\
