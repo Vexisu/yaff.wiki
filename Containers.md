@@ -2,9 +2,9 @@ Yaff introduces several types of containers, prividing responsive front-end.
 
 ## Segment
 Segments are used to separate and center horizontally content of the website.
-### **Class:**
+### Class
 `yaff segment`
-### **Example:**
+### Example
 ```html
 <div class="yaff segment">
     <div>Separated content</div>
@@ -17,9 +17,9 @@ Articles are formatted, responsive containers. The following table presents arti
 |---|---|---|
 | 90% of the screen's width | 768px | 1024px |
 
-### Class:
+### Class
 `yaff article`
-### Example:
+### Example
 ```html
 <div class="yaff article">
     <div>Content</div>
@@ -28,9 +28,9 @@ Articles are formatted, responsive containers. The following table presents arti
 
 ## Simple article
 Simple articles behave like normal articles, but are not visually distinctive.\
-### **Class:** 
+### Class:
 `yaff simple-article`
-### **Example:**
+### Example:
 ```html
 <div class="yaff simple-article">
     <div>Content</div>
