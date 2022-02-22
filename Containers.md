@@ -27,7 +27,7 @@ Articles are formatted, responsive containers. The following table presents arti
 ```
 
 ## Simple article
-Simple articles behave like normal articles, but are not visually distinctive.\
+Simple articles behave like normal articles, but are not visually distinctive.
 ### Class:
 `yaff simple-article`
 ### Example:
