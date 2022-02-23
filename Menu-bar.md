@@ -4,6 +4,6 @@ The menu bar allows to create simple, full width bar with vertically centered it
 ### Example
 ```html
 <div class="yaff menu-bar">
-    <a class="yaff simple-button">Button</div>
+    <a class="yaff simple-button">Button</a>
 </div>
 ```
